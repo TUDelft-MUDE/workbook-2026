@@ -194,7 +194,13 @@ parts:
         sections:
         - file: convert_files/max_even_squared.md
         - file: convert_files/my_test.md
-    
+    - file: assignments/WS2.4/README.md
+      sections:
+      - file: assignments/WS2.4/Atmospheric_Pressure.ipynb
+    #- file: assignments/GA2.4/README.md
+    #  sections:
+    #  - file: assignments/GA2.4/Analysis.ipynb
+    #  - file: assignments/GA2.4/report.md
 
 - caption: Miscellaneous
   chapters:
