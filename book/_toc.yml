@@ -203,6 +203,11 @@ parts:
       sections:
       - file: assignments/GA2.4/analysis.ipynb
       - file: assignments/GA2.4/report.md
+  - file: weeks/week2_5.md
+    sections:
+    - file: assignments/PA2.5/README.md
+      sections:
+      - file: assignments/PA2.5/packaging.md
 
 - caption: Miscellaneous
   chapters:
