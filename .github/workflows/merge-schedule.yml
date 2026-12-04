@@ -7,8 +7,8 @@ on:
       - edited
       - synchronize
   schedule:
-    # Every 30 minutes past the hour 
-    - cron: '30 * * * *'
+    - cron: '30 12 * * 3,5'
+      timezone: 'Europe/Amsterdam'
 
 jobs:
   merge_schedule:
