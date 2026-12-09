@@ -206,6 +206,15 @@ parts:
     - file: assignments/PA2.5/README.md
       sections:
       - file: assignments/PA2.5/packaging.md
+        sections:
+        - file: convert_files/pyproject.md
+        - file: convert_files/__init__.md
+        - file: convert_files/benchmark_operations2.md
+        - file: convert_files/main.md
+        - file: convert_files/mesh_utils2.md
+    - file: assignments/WS2.5/README.md
+      sections:
+      - file: assignmnets/WS2.5/WS_2_5_profit_vs_planet.ipynb
 
 - caption: Miscellaneous
   chapters:
