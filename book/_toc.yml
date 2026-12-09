@@ -216,7 +216,7 @@ parts:
         - file: convert_files/mesh_utils2.md
     - file: assignments/WS2.5/README.md
       sections:
-      - file: assignmnets/WS2.5/WS_2_5_profit_vs_planet.ipynb
+      - file: assignments/WS2.5/WS_2_5_profit_vs_planet.ipynb
 
 - caption: Miscellaneous
   chapters:
