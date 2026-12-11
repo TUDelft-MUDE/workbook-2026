@@ -53,7 +53,7 @@
 [submodule "book/assignments/PA2.6"]
 	path = book/assignments/PA2.6
 	url = https://github.com/MUDE-2026/PA2.6.git
-	branch = assignment
+	branch = solution
 [submodule "book/assignments/PA2.7"]
 	path = book/assignments/PA2.7
 	url = https://github.com/MUDE-2026/PA2.7.git
