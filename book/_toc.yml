@@ -227,6 +227,9 @@ parts:
     - file: assignments/PA2.6/README.md
       sections:
       - file: convert_files/split.md
+    - file: assignments/WS2.6/README.md
+      sections:
+      - file: assignments/WS2.6/neuralnets.ipynb
 - caption: Miscellaneous
   chapters:
   - file: changelog.md
