@@ -7,7 +7,7 @@ on:
       - edited
       - synchronize
   schedule:
-    - cron: '30 12 * * 3,5'
+    - cron: '45 12 * * 3,5'
       timezone: 'Europe/Amsterdam'
 
 jobs:
