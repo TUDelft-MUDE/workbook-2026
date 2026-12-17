@@ -2,7 +2,10 @@
 
 [TeachBooks Versioning](https://teachbooks.io/manual/features/versioning.html) is used (a special type of semantic numbering for educational purposes) with generic format `v<academic_year>.<additions>.<errata>`, with an additional `.pre-release` added for incomplete books.
 
-## 2026-12-09: v2026.54.0.pre-release
+## 2026-12-17: v2026.55.0.pre-release
+- Added solutions to [workshop assignment week 2.6](assignments/WS2.6/README.md)
+
+## 2026-12-16: v2026.54.0.pre-release
 - Added solutions to [programming assignment week 2.6](assignments/PA2.6/README.md)
 - Added [workshop assignment week 2.6](assignments/WS2.6/README.md)
 
