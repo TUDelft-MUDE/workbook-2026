@@ -228,6 +228,11 @@ parts:
       sections:
       - file: assignments/GA2.6/concrete.ipynb
       - file: assignments/GA2.6/report.md
+  - file: weeks/week2_7.md
+    sections:
+    - file: assignments/PA2.7/README.md
+      sections:
+      - file: assignments/PA2.7/pandas.ipynb
 - caption: Miscellaneous
   chapters:
   - file: changelog.md
